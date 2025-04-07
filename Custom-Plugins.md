@@ -2,4 +2,8 @@ This page lists and describes the different custom plugins we implemented into o
 
 | Plugin Name | Use | Creator |
 | ----------- | --- | ------- |
-| Prayer Times | This plugin fetches data from an online API that provides data on the different prayer times during a given day. The Location of the user was intended to be a variable parameter, but the location of Port Of Spain is used since the geographical area of the country is sufficient for this cause. | Mark Lessey |
+| Prayer Times | This plugin first fetches data from an online API that provides data on the different prayer times during a given day. When this is done, a new prayer times page is generated and the information is displayed there. The Location of the user was intended to be a variable parameter, but the location of Port Of Spain is used since the geographical area of the country is sufficient for this cause. The prayer times appear dynamically for day, which is displayed in the prayer times page. | Mark Lessey |
+| ----------- | --- | ------- | 
+| Hadith Selection | | Jared De Four| 
+| ----------- | --- | ------- |
+| Zakaat Calculator | | Sajdah Al Razi |
