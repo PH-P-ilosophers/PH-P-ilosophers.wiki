@@ -1,5 +1,7 @@
 # User Roles 
 
+### The different Users added to the website. Their given roles, Emails, User Names and Passwords are also listed.
+
 | User Name | Password | User Type | Email Address |
 | -------- | -------- | --------- | ------------- |
 | JarryWarry | Peanut*104 | Subscriber | jared.defour@my.uwi.edu |
