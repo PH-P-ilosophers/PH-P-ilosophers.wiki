@@ -1,9 +1,11 @@
 <ul>
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki">Home
-  <li>
-    <ul>
-      <li>Sub-page</li>
-      <li>Sub-page two</li>
-    </ul>
+  <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Content-Structure">
+<li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Custom-Plugins">
+<ul>
+<li><a href = 
+</ul>
+<li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Custom-Post-Types">
+<li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Functionality">
 </li>
 </ul>
