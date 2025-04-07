@@ -1,4 +1,3 @@
-## Zakaat Calculator
 **Author - Sajdah Al Razi**
 
 ### What is it?
