@@ -1,4 +1,4 @@
-# Custom Post Types
+
 
 Below are the custom types used, along with their specifications:
 |_**Post Type**_|_**Digital Content**_|_**Custom Fields**_|_**Relationships**_|
