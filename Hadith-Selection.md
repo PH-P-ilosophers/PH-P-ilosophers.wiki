@@ -1,5 +1,15 @@
 **Author - Jared De Four**
 
+### What is it?
+
+T
+
+### What does it do?  
+
+T
+
+## Features
+
 The Hadith reminders plugin fetches daily hadith reminders from an [online API service](https://hadithapi.com/). 
 
 ![image](https://github.com/user-attachments/assets/1298ad0a-5139-4b15-8db1-8aac0ade575a)
