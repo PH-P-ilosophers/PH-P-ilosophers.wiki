@@ -6,4 +6,4 @@ This page lists and describes the different custom plugins we implemented into o
  
 | Hadith Selection | The Hadith selection plugin  | Jared De Four| 
 
-| Zakaat Calculator | | Sajdah Al Razi |
+| Zakaat Calculator | This is a test | Sajdah Al Razi |
