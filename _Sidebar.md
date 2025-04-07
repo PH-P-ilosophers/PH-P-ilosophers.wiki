@@ -3,7 +3,7 @@
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Content-Structure">
 <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Custom-Plugins">
 <ul>
-<li><a href = 
+<li>
 </ul>
 <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Custom-Post-Types">
 <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Functionality">
