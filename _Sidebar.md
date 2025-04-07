@@ -6,7 +6,7 @@
     <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Hadith-Selection">Hadith Selection
     <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Prayer-Times-Plugin">Prayer Time
     <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Zakaat-Calculator">Zakaat Calculator
-    <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Hadith-Selection">Hadith Selection
+    <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Q&A-Forum">Q&A Forum
   </ul>
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Project-Overview">Project Overview
   <li><a href = "https://github.com/PH-P-ilosophers/PH-P-ilosophers/wiki/Website-Design">Website Design
