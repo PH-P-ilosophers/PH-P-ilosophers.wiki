@@ -8,7 +8,7 @@ A Zakat calculator that helps Muslims calculate their obligatory charity based o
 
 * Creates a shortcode [zakat_calculator] that displays the calculator on any page
 * Calculates Zakat based on a comprehensive wealth assessment (including personal and business assets)
-* Fetches gold prices (using an api) to determine the *Nisab threshold
+* Uses a static Silver price to determine the *Nisab threshold
 * Provides results showing if the user has reached the Nisab threshold
 * Has an admin settings page to configure the calculator parameters
 
