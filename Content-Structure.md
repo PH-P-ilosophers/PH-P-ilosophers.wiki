@@ -1,5 +1,10 @@
 # Site Map
 
-# Content Type
+# Content Types
+
+* Live Streams
+* Q&A
+* Photo Gallery
+* Info-graphic
 
 # Page Templates 
