@@ -12,11 +12,6 @@ A Zakat calculator that helps Muslims calculate their obligatory charity based o
 * Provides results showing if the user has reached the Nisab threshold
 * Has an admin settings page to configure the calculator parameters
 
-### Security measures:
-
-### 
-1. ABSPATH Check: Checks for the defined ABSPATH constant, which prevents direct access to the plugin file. This ensures it can only be executed through the WordPress environment.
-2. Nonce Verification: Implements WordPress nonces (number used once) to prevent CSRF attacks. They’re created when the form is generated, and verified when the form is submitted.
 
 ### Snippets
 <img width="1278" alt="image" src="https://github.com/user-attachments/assets/94577035-cd4a-42fa-a755-639e8d209301" />
