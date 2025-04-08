@@ -1,11 +1,16 @@
 # Team Details
  
-## Members 
+## Members / Roles
 
-Jared De Four - 
+Jared De Four - Project Manager
 
-Sajdah Al Razi - 
+Sajdah Al Razi - Secretary / Member
 
-Mark Lessey - 
+Mark Lessey - Researcher / Member
 
-## Roles 
+## Contributions:
+Jared De Four:
+
+Sajdah Al Razi:
+
+Mark Lessey:
