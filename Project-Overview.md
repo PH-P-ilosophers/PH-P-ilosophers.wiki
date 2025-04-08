@@ -21,7 +21,9 @@ Weekly hadith selections from the Imam.
 
 A section featuring the daily prayer times, and during Ramadaan, the Suhoor/Iftaar times as well.
 
-### 4. 
+### 4. Question and Answer Forum
+
+The Question and Answer forum where users can generate questions to the forum for discussions about given topics. 
 
 ### Unique Interactive Feature: Zakaat Calculator
 
