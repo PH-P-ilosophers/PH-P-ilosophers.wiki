@@ -29,7 +29,7 @@ $query = new WP_Query(array(
 
 ### Description
 
-The above query is used to fetch the previous events based on 
+The above query is used to fetch the previous events, providing pagination to allow the user to cycle between all. There is also a mirrored version of this functionality found in the upcoming events which provides the same functionality
 
 ## Dynamic Landing Page Query
 ```
@@ -51,6 +51,12 @@ $query = new WP_Query(array(
 ```
 
 ### Description
+
+The above query works in tandem with a function which returns a random post type. The query is used to provide dynamic content to the user on each reload, allowing for a unique landing page experience.
+
+***Addition***
+
+One change that should have been made to this function that was not initially apparent with the limited content used, is to switch the order from ASC to DESC to make it work such that the content will be even more dynamic. The functionality should have also been extracted into a plugin to allow the user to add more event types from the dashboard to provide further extensibility of the website
 
 
 ## Associated Events Query
