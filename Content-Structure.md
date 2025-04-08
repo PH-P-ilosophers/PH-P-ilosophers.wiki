@@ -9,4 +9,4 @@
 * Info-graphic
 
 # Page Templates 
-![image](https://github.com/user-attachments/assets/cfbbaacd-6f2b-4ea5-aa5f-8fd7f8329309)
+![image](https://github.com/user-attachments/assets/338bea71-5b53-4439-8512-4ab349f2bd0e)
