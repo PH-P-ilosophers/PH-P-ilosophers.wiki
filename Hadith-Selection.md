@@ -7,7 +7,7 @@ The Hadith reminders plugin fetches daily hadith reminders from an [online API s
 
 ### What does it do?  
 
-T
+The plugin generates a daily hadith selection for users, providing them a source of guidance right on the site to follow.
 
 ## Features
 
@@ -20,7 +20,7 @@ The plugin creates a hadith selection page if it does not exists, and when the u
 
 ### Custom Post Types
 
-The plugin creates a hadith selection post type
+The plugin creates a hadith selection post type with the specified custom fields below. As stated above, the post type will then be used to create a hadith selection from the API.
 
 ![image](https://github.com/user-attachments/assets/86ae9af6-11c1-4284-81cb-ba6b7fca958c)
 
