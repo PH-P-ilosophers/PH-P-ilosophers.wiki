@@ -2,7 +2,8 @@
 
 ### What is it?
 
-T
+The Hadith reminders plugin fetches daily hadith reminders from an [online API service](https://hadithapi.com/). 
+
 
 ### What does it do?  
 
@@ -10,10 +11,17 @@ T
 
 ## Features
 
-The Hadith reminders plugin fetches daily hadith reminders from an [online API service](https://hadithapi.com/). 
+### Page Creation/ Post Generation
 
+The plugin creates a hadith selection
+![image](https://github.com/user-attachments/assets/35882546-086f-43e1-a5cd-5d6049e9aa68)
+
+
+### Custom Post Types
 
 ![image](https://github.com/user-attachments/assets/86ae9af6-11c1-4284-81cb-ba6b7fca958c)
+
+![image](https://github.com/user-attachments/assets/6cd2191f-c468-4946-bb85-d5d1f0bff0bf)
 
 
 ### Admin Menu
@@ -24,7 +32,7 @@ The Hadith reminders plugin fetches daily hadith reminders from an [online API s
 
 ![image](https://github.com/user-attachments/assets/25fc3880-37c9-4a73-b674-d6ec526b5f4b)
 
-![image](https://github.com/user-attachments/assets/6cd2191f-c468-4946-bb85-d5d1f0bff0bf)
+
 
 
 
