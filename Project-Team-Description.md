@@ -11,7 +11,7 @@ Mark Lessey - Researcher / Member
 ## Contributions:
 ### Jared De Four:
 * Hadith Selection Plugin.
-* Custom Queries
+* Custom Queries / WP Queries
 * Setting deadlines/milestones for the group
 
 ### Sajdah Al Razi: 
