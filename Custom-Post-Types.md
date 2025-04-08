@@ -11,3 +11,6 @@ Below are the custom types used, along with their specifications:
 |Ramadan Insights| Wiki| Image, Date(2)||
 |Ramadan Year|Image |Image||
 
+### Addition
+
+The initial table was kept to provide the original plan, however prayer times did not remain in use as a post type, as it made more sense to have it dynamically generate based on the day. This reasoning is because the primary reason for having a prayer time is to know when to pray on a specific day.
